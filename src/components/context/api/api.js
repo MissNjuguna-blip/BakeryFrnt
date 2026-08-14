@@ -2,7 +2,7 @@ import axios from 'axios'
 
 
 const api = axios.create ({
-    baseURL:"https://virginiaemp.alwaysdata.net/api/",
+    baseURL:"https://virginiabakery.alwaysdata.net/api/",
     // baseURL:"http://127.0.0.1:8000/api/",
     headers :{
         //tells Json we are using json data type
