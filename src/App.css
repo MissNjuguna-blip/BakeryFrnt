@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+
+.dash-header {
+  color: rgb(75, 31, 31);
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+}
+.dash-icon {
+  color: rgb(75, 31, 31);
+}
+.nav {
+  background-color: rgb(75, 31, 31);
+  width: 100%;
+}
+.nav-span{
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+}
+
+.submit-button {
+  background-color: rgb(75, 31, 31);
+}
+.form-header {
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+  /* font-size: 700; */
+  text-align: center;
+  color: rgb(75, 31, 31);
+}
+.active-sidebar {
+  background-color: rgb(122, 54, 54);
+}
+
+.bg-sidebar {
+  background-color: rgb(122, 54, 54);
+}
+
+.order-header {
+  color: rgb(75, 31, 31);
+}
+
+.form-header{
+  color: rgb(75, 31, 31);
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+}
+.order-card{
+  border-color: rgb(75, 31, 31);
+}
+
+.profile{
+  font-style: italic;
+  font-family: 'Times New Roman', Times, serif;
+}
+.profile-header {
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+  color: rgb(75, 31, 31);
+}
+
+.cart-image {
+  width: 20px important;
+  height: 20px important;
+}
+
+.carousel {
+  width: 200px;
+  height: 300px;
+  /* position: relative; */
+  display: flex;
+  flex-direction: row;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px;
+  scroll-behavior: smooth;
+  white-space: nowrap;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+
+}
+
+
+@layer components{
+  .card{
+    @apply bg-white rounded-xl shadow-md p-6
+  }
+
+  .select{
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg outline-none transition
+    focus:ring-2 focus:ring-green-500 focus:border-green-500
+  }
+
+  .milk-btn {
+    @apply bg-green-600 text-white font-medium py-3 px-4 rounded-lg 
+    hover:bg-green-600 transition duration-200
+  }
+
+  .form-label {
+    @apply block mb-2 text-sm font-medium py-3 text-gray-700
+  }
+}
